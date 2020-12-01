@@ -55,18 +55,18 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 * What happens if the user with the username or email already exists?
 * What happens if the user enters the wrong password confirmation?
 ## Acceptance Criteria
-1. * Given that I'm a user who has not signed up yet and
- * When I'm on the /signup route
- * Then there will be a signup form with a email, and password field and a "Sign Up" button to submit the form.
+1. Given that I'm a user who has not signed up yet and
+   * When I'm on the /signup route
+   * Then there will be a signup form with a email, and password field and a "Sign Up" button to submit the form.
 2. When I try to fill out the form with a user that already exists with a valid password and press Enter or press the "Sign Up" button
- * Then at the top of the form, I will see a RED message User already exists.
+   * Then at the top of the form, I will see a RED message User already exists.
 3. When I try to fill out the form with a password shorter than 10 characters and press Enter or click the "Sign Up" button
- * Then at the top of the form, I will see a RED message Password must be at least 10 characters long.
+   * Then at the top of the form, I will see a RED message Password must be at least 10 characters long.
 4. When I try to fill out the form with a valid email, and password and press Enter or click the "Sign Up" button
- * Then I will be redirected to the homepage at the / route.
+   * Then I will be redirected to the homepage at the / route.
 5. Given that I am a user that just signed up
- * When I refresh the homepage at the / route
- * Then I will still be logged in
+   * When I refresh the homepage at the / route
+   * Then I will still be logged in
 # Demo User
 As a first-time user who just wants to demo Query, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Query without having to go through the trouble of creating a new account.
 
