@@ -28,20 +28,20 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Acceptance Criteria
 1. Given that I'm a logged-out user and
-* When I'm on the /login route
-* Then there will be a login form with an email and password field and a "Login" button to submit the form.
+  * When I'm on the /login route
+  * Then there will be a login form with an email and password field and a "Login" button to submit the form.
 2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-* Then at the top of the form, I will see a red message Invalid Login. Please try again.
+  * Then at the top of the form, I will see a red message Invalid Login. Please try again.
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-* Then at the top of the form, I will see a red message Invalid Login :( please try again.
+  * Then at the top of the form, I will see a red message Invalid Login :( please try again.
 4. When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
-* Then I will be redirected to the homepage at the / route.
+  * Then I will be redirected to the homepage at the / route.
 5. Given that I am a logged-in user
-* When I refresh the homepage at the / route
-* Then I will still be logged in
+  * When I refresh the homepage at the / route
+  * Then I will still be logged in
 6. Given that I am a logged-out user
-* When I try to navigate to the homepage at the / route
-* Then I will be redirected to the /login route
+  * When I try to navigate to the homepage at the / route
+  * Then I will be redirected to the /login route
 
 # Signup
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Query.
@@ -76,15 +76,15 @@ As a first-time user who just wants to demo Query, I want to be able to try out 
 
 ## Acceptance Criteria
 1. Given that I’m a first-time user on Query and want to demo the site without having to make an account
-* When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
-* Then I will be logged in as a “demo user” and redirected to the homepage at the /route.
+  * When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
+  * Then I will be logged in as a “demo user” and redirected to the homepage at the /route.
 # Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
 ## Acceptance Criteria
 1. Given that I need to log out of my session to prevent other users on the device from accessing my account
-* When I want to log out, I go to the navigation bar and click the log out button
-* Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
+  * When I want to log out, I go to the navigation bar and click the log out button
+  * Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
 
 # Create Questions
 As a logged-in user, I want to be able to post questions so that I can get answers from the community.
@@ -111,10 +111,10 @@ As a logged-in user, I want to be able to post questions so that I can get answe
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* You would be redirected to the /log-in page
+  * You would be redirected to the /log-in page
 2. When I try to submit a form with no content
-* You will be taken back to question's page.
-5. Given that I submit a form with an acceptable value for content.
+  * You will be taken back to question's page.
+3. Given that I submit a form with an acceptable value for content.
 You will be redirected to the question's page.
 # Remove Questions
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
@@ -137,9 +137,9 @@ As an authorized user, I want to be able to delete my questions so that they and
 
 ## Acceptance Criteria
 1. Given that I try to remove a question that is not my own?
-* This will not be possible as the delete button will only show up if it is your own question.
+  * This will not be possible as the delete button will only show up if it is your own question.
 2. Given that I try to go to a removed question's page
-* Page Not Found
+  * Page Not Found
 # Edit Questions
 As an authorized user, I want to be able to edit my questions so that it's content will change.
 
@@ -165,7 +165,7 @@ As an authorized user, I want to be able to edit my questions so that it's conte
 ## Acceptance Criteria
 1. Given that I try to edit a question that is not my own? *This will not be possible as the edit button will only show up if it is your own question.
 2. When I try to submit a form with no content
-* You will get an error message of "Content Required"
+  * You will get an error message of "Content Required"
 3. Given that I submit a form with an acceptable value content.
 You will be redirected to the question's page.
 
@@ -232,13 +232,13 @@ As a logged-in user, I want to be able to answer questions so that I can help th
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* You would be redirected to the /log-in page
+  * You would be redirected to the /log-in page
 2. When I try to submit a form/answer with no content 
-* You will get an error message of “Content Required"
+  * You will get an error message of “Content Required"
 3. Given that I submit a form/answer with max characters long.
-* You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
+  * You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
 4. Given that I submit a form with an acceptable value for content.
-* You will be redirected to the question's page.
+  * You will be redirected to the question's page.
 # Remove Answers
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
@@ -260,17 +260,17 @@ As an authorized user, I want to be able to delete my questions so that they and
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* There will be no delete button for that answer
+  * There will be no delete button for that answer
 2. Given that I'm a user who is signed in and is not the owner of the answer.
-* There will be no delete button for that answer
+  * There will be no delete button for that answer
 3. Given that I'm a user who is signed in and is the owner of the answer.
-* There will be delete button for answer that you have written
+  * There will be delete button for answer that you have written
 4. Given that I'm a user who is signed in and is the owner of the answer and I try to delete.
-* Will get a confirmation popup window. Once they confirm answer will be deleted.
+  * Will get a confirmation popup window. Once they confirm answer will be deleted.
 5. Given that I'm a user who is signed in and is the owner of the answer and I try to delete and do not confirm.
-* I will be redirected to the last page where i was
+  * I will be redirected to the last page where i was
 6. Once answer is deleted
-* Answer count and feed will update accordingly
+  * Answer count and feed will update accordingly
 # Edit Answers
 As an authorized user, I want to be able to edit my answers so that it's content will change.
 
@@ -295,17 +295,17 @@ As an authorized user, I want to be able to edit my answers so that it's content
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* There will be no edit button for that answer
+  * There will be no edit button for that answer
 2. Given that I'm a user who is signed in and is not the owner of the answer.
-* There will be no edit button for that answer
+  * There will be no edit button for that answer
 3. Given that I'm a user who is signed in and is the owner of the answer.
-* There will be edit button for answer that you have written
+  * There will be edit button for answer that you have written
 4. Given that I'm a user who is signed in and is the owner of the answer and I try to edit.
-* Will get a confirmation popup window. Once they confirm answer will be edited.
+  * Will get a confirmation popup window. Once they confirm answer will be edited.
 5. Given that I'm a user who is signed in and is the owner of the answer and I try to edit and do not confirm.
-* I will be redirected to the last page I was on. Edit history(form field) will not be saved
+  * I will be redirected to the last page I was on. Edit history(form field) will not be saved
 6. Once answer is edited
-* Answer with updated content will update accordingly
+  * Answer with updated content will update accordingly
 # View Answers
 As an unauthorized user, I want to be able to view questions on the home page.
 
@@ -352,17 +352,17 @@ TO DO
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* There will be no UP/DOWN vote for questions
+  * There will be no UP/DOWN vote for questions
 2. Given that I'm a user who is signed in and is NOT the owner of the question.
-* There will be UP/DOWN vote for that question
+  * There will be UP/DOWN vote for that question
 3. Given that I'm a user who is signed in and is the owner of the question.
-* There will be no UP/DOWN vote for that question
+  * There will be no UP/DOWN vote for that question
 4. Given that I'm a user who is signed in and is NOT the owner of the question and I UP/DOWN vote a question.
-* UP/DOWN vote count for that question will be updated.
+  * UP/DOWN vote count for that question will be updated.
 5. Given that I'm a user who is signed in and is NOT the owner of the question and after I UP/DOWN vote a question.
-* You will stay at the same page. Vote count will update.
+  * You will stay at the same page. Vote count will update.
 6. Given that I'm a user who is signed in and IS the owner of the question and I try to change the vote.
-* Nothing happens
+  * Nothing happens
 7. Once vote is changed
 > Vote count update accordingly
 
@@ -384,15 +384,15 @@ As an authorized user, I want to be able to upVote/downVote a answer so that I c
 
 ## Acceptance Criteria
 1. Given that I'm a user who is not signed in
-* There will be no UP/DOWN vote for answer
+  * There will be no UP/DOWN vote for answer
 2. Given that I'm a user who is signed in and is not the owner of the answer.
-* There will be UP/DOWN vote for that answer
+  * There will be UP/DOWN vote for that answer
 3. Given that I'm a user who is signed in and is the owner of the answer.
-* There will be no UP/DOWN vote for that answer
+  * There will be no UP/DOWN vote for that answer
 4. Given that I'm a user who is signed in and is the NOT owner of the answer and I UP/DOWN vote a answer.
-* UP/DOWN vote count for that answer will be updated.
+  * UP/DOWN vote count for that answer will be updated.
 5. Given that I'm a user who is signed in and is the NOT owner of the answer and after I UP/DOWN vote a answer.
-* You will stay at the same page. Vote count will update.
+  * You will stay at the same page. Vote count will update.
 6. Once vote is changed
 vote count update accordingly
 
@@ -433,9 +433,9 @@ As an authorized user I want to be able to make a comment under answers so I can
 
 ## Acceptance Criteria
 1. Given a logged in user
-* There will be a create comment button
+  * There will be a create comment button
 2. Given a unauthorized user
-* There will not be a create comment button
+  * There will not be a create comment button
 # Edit Comment
 As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
 
@@ -451,11 +451,11 @@ As an authorized user I want to be able to edit comments that I have posted so t
 
 ## Acceptance Criteria
 1. Given a logged in user who "owns" the comment
-* There will be a edit button
+  * There will be a edit button
 2. Given a unauthorized user
-* There will not be a edit button
+  * There will not be a edit button
 3. Given a user who does not "own" the comment
-* There will not be a edit button
+  * There will not be a edit button
 
 # Delete Comments
 As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
@@ -472,11 +472,11 @@ As a authorized user I want to be able to delete my comments so that they aren't
 
 ## Acceptance Criteria
 1. Given a logged in user
-* There will be a delete button
+  * There will be a delete button
 2. Given a unauthorized user
-* There will not be a delete button
+  * There will not be a delete button
 3. Given a user who does not "own" the comment
-* There will not be a delete button
+  * There will not be a delete button
 
 # Read Comments
 As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
