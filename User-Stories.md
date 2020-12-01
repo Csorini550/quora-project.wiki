@@ -1,5 +1,5 @@
 ## Login
-* As an unauthorized user, I want to be able to login to the website via a form, so > that I can access my private information.
+* As an unauthorized user, I want to be able to login to the website via a form, so 1. `that I can access my private information.`
 
 Questions
 Will the user enter a username or an email address to login?
@@ -499,4 +499,3 @@ Where will the comments be seen?
 They will be seen below it's given answer.
 
 Acceptance Criteria
-All users will be able to read comments at /questions/:id
