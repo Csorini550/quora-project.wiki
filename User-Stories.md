@@ -17,13 +17,13 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * What happens if the user doesn't exist yet?
   > Display the message Invalid Login :( please try again.
 
-*What happens if the user enters the wrong password?
+* What happens if the user enters the wrong password?
   > Display the message Invalid Login :( please try again.
 
-*Should this story include allowing a user to reset their password?
+* Should this story include allowing a user to reset their password?
   > Not yet -- maybe in a future story
 
-*Should logging in use session-based or use token-based authentication?
+* Should logging in use session-based or use token-based authentication?
   > We will use session-based auth for now
 
 ## Acceptance Criteria
@@ -42,6 +42,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 6. Given that I am a logged-out user
 * When I try to navigate to the homepage at the / route
 * Then I will be redirected to the /login route
+
 # Signup
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access sink overflow.
 
@@ -53,7 +54,7 @@ Where should the user be redirected after signup?
 Will we allow OAuth authentication via a third party?
 What happens if the user with the username or email already exists?
 What happens if the user enters the wrong password confirmation?
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who has not signed up yet and
 When I'm on the /signup route
 Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
@@ -66,30 +67,30 @@ Then I will be redirected to the homepage at the / route.
 Given that I am a user that just signed up
 When I refresh the homepage at the / route
 Then I will still be logged in
-Demo User
+# Demo User
 As a first-time user who just wants to demo sink overflow, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access sink overflow without having to go through the trouble of creating a new account.
 
-Questions
+## Questions
 *Where would user's have the option to log in as demo user.
 
 In the login form there will be a button to alternatively login as the demo user.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I’m a first-time user on Sink Overflow and want to demo the site without having to make an account
 When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
 Then I will be logged in as a “demo user” and redirected to the homepage at the / route.
-Logout
+# Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
-Questions
-Acceptance Criteria
+## Acceptance Criteria
 Given that I want to log out of my session to prevent other users on the device from accessing my account
 When I go to the navigation bar and click the log out button
 Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
-Create Questions
+
+# Create Questions
 As a logged-in user, I want to be able to post questions so that I can get answers from the community.
 
-Questions
+## Questions
 Will I be able to attach images to my question?
 Yes a user will be able to add images.
 
@@ -111,7 +112,7 @@ Yes.
 How will the users access this page?
 Through a button/link in the main nav menu.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 You would be redirected to the /log-in page
 When I try to submit a form with no title *You will get an error message of "Title Required"
@@ -121,10 +122,10 @@ Given that I submit a form with a title that is more than 50 characters long.
 You will get an error message of "Title is too long, should not be more than 50 characters long."
 Given that I submit a form with an acceptable value for title and content.
 You will be redirected to the question's page.
-Remove Questions
+# Remove Questions
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
-Questions
+## Questions
 Will there be a delete question button under every question?
 No, there would only be a delete button for question of which you are the owner.
 
@@ -140,15 +141,15 @@ User's will stay on the question's page.
 What will happen to the related data for the question(answers, votes, comments)
 All related data will be deleted
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I try to remove a question that is not my own?
 This will not be possible as the delete button will only show up if it is your own question.
 Given that I try to go to a removed question's page
 Page Not Found
-Edit Questions
+# Edit Questions
 As an authorized user, I want to be able to edit my questions so that it's content/title will change.
 
-Questions
+## Questions
 Will I be able to edit the title of the question?
 Yes, the title field is editable.
 
@@ -170,7 +171,7 @@ There will be a save button at the end of the form which would redirect you to t
 Will I be able to cancel my request?
 There will be a cancel button at the end of the form which would redirect you back to the question's page.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I try to edit a question that is not my own? *This will not be possible as the edit button will only show up if it is your own question.
 When I try to submit a form with no title *You will get an error message of "Title Required"
 When I try to submit a form with no content
@@ -179,10 +180,11 @@ Given that I submit a form with a title that is more than 50 characters long.
 You will get an error message of "Title is too long, should not be more than 50 characters long."
 Given that I submit a form with an acceptable value for title and content.
 You will be redirected to the question's page.
-View Questions
+
+# View Questions
 As an unauthorized user, I want to be able to view questions on the home page.
 
-Questions
+## Questions
 How would those questions be ordered?
 The questions will be ordered by vote Count exclusively....for now.
 
@@ -210,15 +212,15 @@ Top 25
 Will I be able to see the answer for that question?
 Yes but not on the feed you'd have to go to the individual question.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I am logged in?
 You will have the ability to view as well as create edit and delete questions.
 Given that I am not logged in
 You will only have the ability to view/read.
-Answers
+# Answers
 As a logged-in user, I want to be able to answer questions so that I can help the community.
 
-Questions
+## Questions
 Will I be able to attach images to my answers?
 Yes a user will be able to add images.(talk it with the group)
 
@@ -243,7 +245,7 @@ Yes decide with the group
 If I am not logged in when trying to create a answer where will I be redirected?
 To the /log-in route
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 You would be redirected to the /log-in page
 When I try to submit a form/answer with no content *You will get an error message of “Content Required"
@@ -251,10 +253,10 @@ Given that I submit a form/answer with max characters long.
 You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
 Given that I submit a form with an acceptable value for title and content.
 You will be redirected to the question's page.
-Remove Answers
+## Remove Answers
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
-Questions
+## Questions
 Will there be a delete question button under every answer?
 No, there would only be a delete button for answers you own.
 
@@ -270,7 +272,7 @@ User's will stay on the question/id page where they can answer again if they wan
 What will happen to the related data for the answers(votes, comments)
 All related data will be deleted votes, answer counts will be adjusted
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 There will be no delete button for that answer
 Given that I'm a user who is signed in and is not the owner of the answer.
@@ -283,10 +285,10 @@ Given that I'm a user who is signed in and is the owner of the answer and I try 
 I will be redirected to the last page where i was
 Once answer is deleted
 Answer count and feed will update accordingly
-Edit Answers
+# Edit Answers
 As an authorized user, I want to be able to edit my answers so that it's content will change.
 
-Questions
+## Questions
 Will I be able to edit the answer?
 Yes, the content field is editable.
 
@@ -305,7 +307,7 @@ There will be a save button at the end of the form which would redirect you to t
 Will I be able to cancel my request?
 There will be a cancel button at the end of the form which would redirect you back to the question/id page.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 There will be no edit button for that answer
 Given that I'm a user who is signed in and is not the owner of the answer.
@@ -318,10 +320,10 @@ Given that I'm a user who is signed in and is the owner of the answer and I try 
 I will be redirected to the last page where i was. edit history(form field) will not be saved
 Once answer is edited
 Answer with updated content will update accordingly
-View Answers
+# View Answers
 As an unauthorized user, I want to be able to view questions on the home page.
 
-Questions
+## Questions
 How would those answers be ordered?
 The answers on the question/id page will be ordered by vote Count.
 
@@ -340,16 +342,16 @@ Yes .
 If i am an unauthorized user will I be able to view answers, comments. or vote?
 Yes .
 
-Acceptance Criteria
+## Acceptance Criteria
 All the users will be able to view the answers irrespective of if they are signed in or not.
 
-Votes question (UP/DOWN)
+# Votes question (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
 
-Acceptance Criteria
+## Acceptance Criteria
 TO DO
 
-Questions
+## Questions
 How will I be able to downVote and upVote a question?
 there will be a downVote button and upVote button on every question on the home page
 
@@ -362,7 +364,7 @@ yes total count of upVote and downVote get adjusted accordingly
 Can I vote on my question?
 No
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 There will be no UP/DOWN vote for questions
 Given that I'm a user who is signed in and is not the owner of the question.
@@ -377,10 +379,11 @@ Given that I'm a user who is signed in and is the owner of the question and I tr
 If you had up voted a question, you will see down vote and vice versa.
 Once vote is changed
 vote count update accordingly
-Votes answer (UP/DOWN)
+
+# Votes answer (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
 
-Questions
+## Questions
 How will I be able to downVote and upVote an answer?
 there will be a downVote button and upVote button on question/id >>answer
 
@@ -393,7 +396,7 @@ yes total count of upVote and downVote get adjusted accordingly
 Can I vote on my answer?
 No
 
-Acceptance Criteria
+## Acceptance Criteria
 Given that I'm a user who is not signed in
 There will be no UP/DOWN vote for answer
 Given that I'm a user who is signed in and is not the owner of the answer.
@@ -408,7 +411,8 @@ Given that I'm a user who is signed in and is the owner of the answer and I try 
 If you had up voted an answer, you will see down vote and vice versa.
 Once vote is changed
 vote count update accordingly
-Bonus: Votes comment (UP/DOWN)
+
+# Bonus: Votes comment (UP/DOWN)
 As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
 
 How will I be able to downVote and upVote a comment?
@@ -429,11 +433,11 @@ No, decide with the group (are we doing this with question?)
 Acceptance Criteria
 TO DO
 
-Comment
-Create Comment
+# Comment
+## Create Comment
 As an authorized user I want to be able to make a comment under answers so I can communicate my thoughts on the answer.
 
-Questions
+## Questions
 How will I be able to make a comment?
 There will be a button on each answer to make a comment
 
@@ -443,15 +447,15 @@ A form will appear under the answer
 What kind of form will it be?
 It will be a text area form at first.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given a logged in user
 There will be a create comment button
 Given a unauthorized user
 There will not be a create comment button
-Edit Comment
+# Edit Comment
 As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
 
-Questions
+## Questions
 How will I be able to edit a comment?
 There will be a button next to each of your comments
 
@@ -461,17 +465,18 @@ A form will populate where your comment is currently.
 What kind of input will the form have?
 The form will have a text area input for content.
 
-Acceptance Criteria
+## Acceptance Criteria
 Given a logged in user who "owns" the comment
 There will be a edit button
 Given a unauthorized user
 There will not be a edit button
 Given a user who does not "own" the comment
 There will not be a edit button
-Delete Comments
+
+# Delete Comments
 As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
 
-Questions
+## Questions
 How will I delete a comment?
 You'll be able to click a button next to your comment.
 
@@ -481,21 +486,23 @@ The comment will be deleted and the page will reload.
 If I am not logged in when trying to create a comment where will I be redirected?
 To the /log-in route
 
-Acceptance Criteria
+## Acceptance Criteria
 Given a logged in user
 There will be a delete button
 Given a unauthorized user
 There will not be a delete button
 Given a user who does not "own" the comment
 There will not be a delete button
-Read Comments
+
+# Read Comments
 As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
 
-Questions
+## Questions
 Will non-logged in users be able to see comments?
 Yes
 
 Where will the comments be seen?
 They will be seen below it's given answer.
 
-Acceptance Criteria
+## Acceptance Criteria
+All users will be able to read comments at /questions/:id
