@@ -60,9 +60,9 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
  * Then there will be a signup form with a username, and password field and a "Sign Up" button to submit the form.
 2. When I try to fill out the form with a username that already exists with a valid password and press Enter or press the "Sign Up" button
  * Then at the top of the form, I will see a red message username already exists.
-3. When I try to fill out the form with a password shorter than 10 characters and press Enter or press the "Sign Up" button
+3. When I try to fill out the form with a password shorter than 10 characters and press Enter or click the "Sign Up" button
  * Then at the top of the form, I will see a red message Password must be at least 10 characters long.
-4. When I try to fill out the form with a valid username, and password and press Enter or press the "Sign Up" button
+4. When I try to fill out the form with a valid username, and password and press Enter or click the "Sign Up" button
  * Then I will be redirected to the homepage at the / route.
 5. Given that I am a user that just signed up
  * When I refresh the homepage at the / route
@@ -77,182 +77,169 @@ As a first-time user who just wants to demo Query, I want to be able to try out 
 
 ## Acceptance Criteria
 1. Given that I’m a first-time user on Query and want to demo the site without having to make an account
-* When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
-* Then I will be logged in as a “demo user” and redirected to the homepage at the / route.
+* When I’m on the log-in page, confronted by the blank “username” and “password” fields, and I click on the button that says “demo user login”
+* Then I will be logged in as a “demo user” and redirected to the homepage at the /route.
 # Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
 ## Acceptance Criteria
-Given that I want to log out of my session to prevent other users on the device from accessing my account
-When I go to the navigation bar and click the log out button
-Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
+1. Given that I need to log out of my session to prevent other users on the device from accessing my account
+* When I want to log out, I go to the navigation bar and click the log out button
+* Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
 
 # Create Questions
 As a logged-in user, I want to be able to post questions so that I can get answers from the community.
 
 ## Questions
-Will I be able to attach images to my question?
-Yes a user will be able to add images.
 
-Where will I be redirected after the question is posted?
-You will be redirected to the question's page.
+* Where will I be redirected after the question is posted?
+> You will be redirected to the question's page.
 
-Will I be shown a confirmation message when I attempt to post a question?
-No, not yet.
+* Will I be shown a confirmation message when I attempt to post a question?
+> No, not yet.
 
-Where will I be inputting my question's title and content?
-Title will go into a text input and the content will go into a text area input.
+* Where will I be inputting my question's content?
+> Question content will go into a text area input.
 
-Will there be a cancel button that redirects you away from the form?
-Yes, it will redirect you back to the last page you were on.
+* Will there be a cancel button that redirects you away from the form?
+> Yes, it will redirect you back to the last page you were on.
 
-Will there be a separate page for the form?
-Yes.
+* Will there be an Add Question button that redirects away from the form?
+> Yes, it will redirect you back to the last page you were oon
 
-How will the users access this page?
-Through a button/link in the main nav menu.
+* Will there be a separate page for the question form?
+> Yes, a form will pop up to be filled out.
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-You would be redirected to the /log-in page
-When I try to submit a form with no title *You will get an error message of "Title Required"
-When I try to submit a form with no content
-You will get an error message of "Content Required"
-Given that I submit a form with a title that is more than 50 characters long.
-You will get an error message of "Title is too long, should not be more than 50 characters long."
-Given that I submit a form with an acceptable value for title and content.
+1. Given that I'm a user who is not signed in
+* You would be redirected to the /log-in page
+2. When I try to submit a form with no content
+* You will be taken back to question's page.
+5. Given that I submit a form with an acceptable value for content.
 You will be redirected to the question's page.
 # Remove Questions
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
 ## Questions
-Will there be a delete question button under every question?
-No, there would only be a delete button for question of which you are the owner.
+* Will there be a delete question button under every question?
+> No, there would only be a delete button for question of which you are the owner.
 
-Where will the delete button reside?
-Within the question's page.
+* Where will the delete button reside?
+> Within the question's page.
 
-Will there be a confirmation for deleting questions?
-Yes, once users confirm that they want to delete their question they will be redirected to the "/" page.
+* Will there be a confirmation for deleting questions?
+> Yes, once users confirm that they want to delete their question they will be > redirected to the "/" page.
 
-What will happen if user's decline the confirmation?
-User's will stay on the question's page.
+* What will happen if user's decline the confirmation?
+> User's will stay on the question's page.
 
-What will happen to the related data for the question(answers, votes, comments)
-All related data will be deleted
+* What will happen to the related data for the question(answers, votes, comments)
+> All related data will be deleted
 
 ## Acceptance Criteria
-Given that I try to remove a question that is not my own?
-This will not be possible as the delete button will only show up if it is your own question.
-Given that I try to go to a removed question's page
-Page Not Found
+1. Given that I try to remove a question that is not my own?
+* This will not be possible as the delete button will only show up if it is your own question.
+2. Given that I try to go to a removed question's page
+* Page Not Found
 # Edit Questions
-As an authorized user, I want to be able to edit my questions so that it's content/title will change.
+As an authorized user, I want to be able to edit my questions so that it's content will change.
 
 ## Questions
-Will I be able to edit the title of the question?
-Yes, the title field is editable.
+* Will I be able to edit the content of my question?
+> Yes, the content field is editable.
 
-Will I be able to edit the content of my question?
-Yes, the content field is editable.
+* Will I be shown confirmation?
+> No
 
-Will I be shown confirmation?
-No
+* Where will the edit button reside?
+> In the question's page
 
-Where will the edit button reside?
-In the question's page
+* Once I press the edit button where will I go?
+> You would be redirected to a form with values already filled in.
 
-Once I press the edit button where will I go?
-You would be redirected to a form with values already filled in.
+* How will I save my edits?
+> There will be a submit button at the end of the form which would redirect you to the question's page.
 
-How will I save my edits?
-There will be a save button at the end of the form which would redirect you to the question's page.
-
-Will I be able to cancel my request?
-There will be a cancel button at the end of the form which would redirect you back to the question's page.
+* Will I be able to cancel my request?
+> There will be a cancel and X button at the end of the form which would redirect you back to the question's page.
 
 ## Acceptance Criteria
-Given that I try to edit a question that is not my own? *This will not be possible as the edit button will only show up if it is your own question.
-When I try to submit a form with no title *You will get an error message of "Title Required"
-When I try to submit a form with no content
-You will get an error message of "Content Required"
-Given that I submit a form with a title that is more than 50 characters long.
-You will get an error message of "Title is too long, should not be more than 50 characters long."
-Given that I submit a form with an acceptable value for title and content.
+1. Given that I try to edit a question that is not my own? *This will not be possible as the edit button will only show up if it is your own question.
+2. When I try to submit a form with no content
+* You will get an error message of "Content Required"
+3. Given that I submit a form with an acceptable value content.
 You will be redirected to the question's page.
 
 # View Questions
 As an unauthorized user, I want to be able to view questions on the home page.
 
 ## Questions
-How would those questions be ordered?
-The questions will be ordered by vote Count exclusively....for now.
+* How would those questions be ordered?
+TODO .............
 
-What data will be shown for questions on the home page?
-We will show the voteCount, title, question, and the username of the person who created it, and the amount of answers it has.
+* What data will be shown for questions on the home page?
+> We will show the voteCount, question, and the username of the person who created it, and the amount of answers it has.
 
-Is the feed filterable or will it just show top questions of all time?
+* Is the feed filterable or will it just show top questions of all time?
 That can come later.
 
-If I click on question where would I go?
-To the question's page.
+* If I click on question where would I go?
+> To the question's page.
 
-Will I see answers and comments and upvotes/downvotes on the question's page.
-Yes that is essential.
+* Will I see answers and comments and upvotes/downvotes on the question's page.
+> Yes that is essential.
 
-If I am the owner of the question, will my question page look different?
-Yes, you will have actions available on your question.
+* If I am the owner of the question, will my question page look different?
+> Yes, you will have actions available on your question.
 
-If i am an unauthorized user will I be able to add answers, comments. or vote?
-No, you will be redirected to the /log-in page.
+* If I am an unauthorized user will I be able to add answers, comments. or vote?
+> No, you will be redirected to the /log-in page.
 
-How many questions are we going to show on the homepage?
-Top 25
+* How many questions are we going to show on the homepage?
+> TODO..........
 
-Will I be able to see the answer for that question?
-Yes but not on the feed you'd have to go to the individual question.
+* Will I be able to see the answer for that question?
+> Yes but not on the feed you'd have to go to the individual question.
 
 ## Acceptance Criteria
-Given that I am logged in?
-You will have the ability to view as well as create edit and delete questions.
-Given that I am not logged in
-You will only have the ability to view/read.
+1. Given that I am logged in?
+* You will have the ability to view as well as create edit and delete questions.
+1. Given that I am not logged in
+* You will only have the ability to view/read.
 # Answers
 As a logged-in user, I want to be able to answer questions so that I can help the community.
 
 ## Questions
-Will I be able to attach images to my answers?
-Yes a user will be able to add images.(talk it with the group)
+* Will I be able to attach images to my answers?
+> Yes a user will be able to add images.(talk it with the Team)
 
-Where will I be redirected after the answer is posted?
-You will be redirected to the question's (id) page.
+* Where will I be redirected after the answer is posted?
+> You will be redirected to the question's (id) page.
 
-Will I be shown a confirmation message when I attempt to post an answer?
-No.
+* Will I be shown a confirmation message when I attempt to post a comment?
+> No.
 
-Where will I be inputting my answers content?
-content will go into a text area input.
+* Where will I be inputting my comment/answer content?
+> Content will go into a text area input.
 
-Will there be a cancel button that redirects you away from the form?
-Yes, it will redirect you back to the last page you were on.
+* Will there be a separate page for the form?
+> Yes.
 
-Will there be a separate page for the form?
-Yes.
+* Will there be a char limit to post my answers
+> Yes decide with the group
 
-Will there be a char limit to post my answers
-Yes decide with the group
-
-If I am not logged in when trying to create a answer where will I be redirected?
-To the /log-in route
+* If I am not logged in when trying to create a answer where will I be redirected?
+> To the /log-in route
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-You would be redirected to the /log-in page
-When I try to submit a form/answer with no content *You will get an error message of “Content Required"
-Given that I submit a form/answer with max characters long.
-You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
-Given that I submit a form with an acceptable value for title and content.
-You will be redirected to the question's page.
+1. Given that I'm a user who is not signed in
+* You would be redirected to the /log-in page
+2. When I try to submit a form/answer with no content 
+* You will get an error message of “Content Required"
+3. Given that I submit a form/answer with max characters long.
+* You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
+4. Given that I submit a form with an acceptable value for content.
+* You will be redirected to the question's page.
 ## Remove Answers
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
