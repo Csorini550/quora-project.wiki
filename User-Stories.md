@@ -3,7 +3,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Questions
 * Will the user enter a username or an email address to login?
-  > User will login via username and password
+  > User will login via email and password
 
 * What routes should we use for login?
   > User will login via /login route
@@ -57,12 +57,12 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ## Acceptance Criteria
 1. * Given that I'm a user who has not signed up yet and
  * When I'm on the /signup route
- * Then there will be a signup form with a username, and password field and a "Sign Up" button to submit the form.
-2. When I try to fill out the form with a username that already exists with a valid password and press Enter or press the "Sign Up" button
- * Then at the top of the form, I will see a red message username already exists.
+ * Then there will be a signup form with a email, and password field and a "Sign Up" button to submit the form.
+2. When I try to fill out the form with a user that already exists with a valid password and press Enter or press the "Sign Up" button
+ * Then at the top of the form, I will see a RED message User already exists.
 3. When I try to fill out the form with a password shorter than 10 characters and press Enter or click the "Sign Up" button
- * Then at the top of the form, I will see a red message Password must be at least 10 characters long.
-4. When I try to fill out the form with a valid username, and password and press Enter or click the "Sign Up" button
+ * Then at the top of the form, I will see a RED message Password must be at least 10 characters long.
+4. When I try to fill out the form with a valid email, and password and press Enter or click the "Sign Up" button
  * Then I will be redirected to the homepage at the / route.
 5. Given that I am a user that just signed up
  * When I refresh the homepage at the / route
@@ -72,12 +72,11 @@ As a first-time user who just wants to demo Query, I want to be able to try out 
 
 ## Questions
 * Where would user's have the option to log in as demo user.
-
 > In the login form there will be a button to alternatively login as the demo user.
 
 ## Acceptance Criteria
 1. Given that I’m a first-time user on Query and want to demo the site without having to make an account
-* When I’m on the log-in page, confronted by the blank “username” and “password” fields, and I click on the button that says “demo user login”
+* When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
 * Then I will be logged in as a “demo user” and redirected to the homepage at the /route.
 # Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
