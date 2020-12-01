@@ -204,7 +204,7 @@ That can come later.
 ## Acceptance Criteria
 1. Given that I am logged in?
 * You will have the ability to view as well as create edit and delete questions.
-1. Given that I am not logged in
+2. Given that I am not logged in
 * You will only have the ability to view/read.
 # Answers
 As a logged-in user, I want to be able to answer questions so that I can help the community.
@@ -240,94 +240,94 @@ As a logged-in user, I want to be able to answer questions so that I can help th
 * You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
 4. Given that I submit a form with an acceptable value for content.
 * You will be redirected to the question's page.
-## Remove Answers
+# Remove Answers
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
 ## Questions
-Will there be a delete question button under every answer?
-No, there would only be a delete button for answers you own.
+* Will there be a delete question button under every answer?
+> No, there would only be a delete button for answers you own.
 
-Where will the delete button reside?
-Within the question's page but near the answer
+* Where will the delete button reside?
+> Within the question's page but near the answer
 
-Will there be a confirmation for deleting answers?
-Yes, once users confirm that they want to delete their answers they will be redirected to the question/id page?
+* Will there be a confirmation for deleting answers?
+> Yes, once users confirm that they want to delete their answers they will be redirected to the question/id page?
 
-What will happen if user's decline the confirmation?
-User's will stay on the question/id page where they can answer again if they want
+* What will happen if user's decline the confirmation?
+> User's will stay on the question/id page where they can answer again if they want
 
-What will happen to the related data for the answers(votes, comments)
-All related data will be deleted votes, answer counts will be adjusted
+* What will happen to the related data for the answers(votes, comments)
+> All related data will be deleted votes, answer counts will be adjusted
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-There will be no delete button for that answer
-Given that I'm a user who is signed in and is not the owner of the answer.
-There will be no delete button for that answer
-Given that I'm a user who is signed in and is the owner of the answer.
-There will be delete button for answer that you have written
-Given that I'm a user who is signed in and is the owner of the answer and I try to delete.
-will get a confirmation popup window. Once they confirm answer will be deleted.
-Given that I'm a user who is signed in and is the owner of the answer and I try to delete and do not confirm.
-I will be redirected to the last page where i was
-Once answer is deleted
-Answer count and feed will update accordingly
+1. Given that I'm a user who is not signed in
+* There will be no delete button for that answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+* There will be no delete button for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+* There will be delete button for answer that you have written
+4. Given that I'm a user who is signed in and is the owner of the answer and I try to delete.
+* Will get a confirmation popup window. Once they confirm answer will be deleted.
+5. Given that I'm a user who is signed in and is the owner of the answer and I try to delete and do not confirm.
+* I will be redirected to the last page where i was
+6. Once answer is deleted
+* Answer count and feed will update accordingly
 # Edit Answers
 As an authorized user, I want to be able to edit my answers so that it's content will change.
 
 ## Questions
-Will I be able to edit the answer?
-Yes, the content field is editable.
+* Will I be able to edit the answer?
+> Yes, the content field is editable.
 
-Will I be shown confirmation?
-No
+* Will I be shown confirmation?
+> No
 
-Where will the edit button reside?
-In the question/id>>answer>>edit button
+* Where will the edit button reside?
+> In the question/id>>answer>>edit button
 
-Once I press the edit button where will I go?
-You would be redirected to a form with values already filled in.
+* Once I press the edit button where will I go?
+> You would be redirected to a form with values already filled in.
 
-How will I save my edits?
-There will be a save button at the end of the form which would redirect you to the question/id page.
+* How will I save my edits?
+> There will be a save button at the end of the form which would redirect you to the question/id page.
 
-Will I be able to cancel my request?
-There will be a cancel button at the end of the form which would redirect you back to the question/id page.
+* Will I be able to cancel my request?
+> There will be a cancel and X button at the end of the form which would redirect you back to the question/id page.
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-There will be no edit button for that answer
-Given that I'm a user who is signed in and is not the owner of the answer.
-There will be no edit button for that answer
-Given that I'm a user who is signed in and is the owner of the answer.
-There will be edit button for answer that you have written
-Given that I'm a user who is signed in and is the owner of the answer and I try to edit.
-will get a confirmation popup window. Once they confirm answer will be edited.
-Given that I'm a user who is signed in and is the owner of the answer and I try to edit and do not confirm.
-I will be redirected to the last page where i was. edit history(form field) will not be saved
-Once answer is edited
-Answer with updated content will update accordingly
+1. Given that I'm a user who is not signed in
+* There will be no edit button for that answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+* There will be no edit button for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+* There will be edit button for answer that you have written
+4. Given that I'm a user who is signed in and is the owner of the answer and I try to edit.
+* Will get a confirmation popup window. Once they confirm answer will be edited.
+5. Given that I'm a user who is signed in and is the owner of the answer and I try to edit and do not confirm.
+* I will be redirected to the last page I was on. Edit history(form field) will not be saved
+6. Once answer is edited
+* Answer with updated content will update accordingly
 # View Answers
 As an unauthorized user, I want to be able to view questions on the home page.
 
 ## Questions
-How would those answers be ordered?
-The answers on the question/id page will be ordered by vote Count.
+* How would the answers be ordered?
+> TODO............ by vote count?
 
-When an answer is downvoted or upVoted will the ordering get adjusted immediately?
-yes
+* When an answer is downvoted or upVoted will the ordering get adjusted immediately?
+> yes
 
-What data will be shown for answers on the /question/id page for the owner of answers?
-Will show the voteCount, answer, and the username of the person who answered it, edit and delete button.
+* What data will be shown for answers on the /question/id page for the owner of answers?
+> Will show the voteCount, answer, and the username of the person who answered it, edit and delete button.
 
-What data will be shown for answers on the /question/id page for the NOT-owners of answers?
-Will show the voteCount, answer, and the username of the person who answered it.
+* What data will be shown for answers on the /question/id page for the NOT-owners of answers?
+> Will show the voteCount, answer, and the username of the person who answered it.
 
-Will I see comments and upvotes/downvotes on the question/id>>answer page.
-Yes .
+* Will I see comments and upvotes/downvotes on the question/id>>answer page.
+> Yes .
 
-If i am an unauthorized user will I be able to view answers, comments. or vote?
-Yes .
+* If I am an unauthorized user will I be able to view answers, comments. or vote?
+> Yes .
 
 ## Acceptance Criteria
 All the users will be able to view the answers irrespective of if they are signed in or not.
@@ -339,157 +339,155 @@ As an authorized user, I want to be able to upVote/downVote a question so that I
 TO DO
 
 ## Questions
-How will I be able to downVote and upVote a question?
-there will be a downVote button and upVote button on every question on the home page
+* How will I be able to downVote and upVote a question?
+> There will be a downVote button and upVote button on every question on the home page
 
-Where will I be redirected after I vote?
-no redirection, user stays on the same page. However count of upVote and downVote changes
+* Where will I be redirected after I vote?
+> no redirection, user stays on the same page. However count of upVote and downVote changes
 
-After I vote does the count changes?
-yes total count of upVote and downVote get adjusted accordingly
+* After I vote does the count changes?
+> Yes, total count of upVote and downVote get adjusted accordingly
 
-Can I vote on my question?
-No
+* Can I vote on my question?
+> No
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-There will be no UP/DOWN vote for questions
-Given that I'm a user who is signed in and is not the owner of the question.
-There will be UP/DOWN vote for that question
-Given that I'm a user who is signed in and is the owner of the question.
-There will be no UP/DOWN vote for that question
-Given that I'm a user who is signed in and is the NOT owner of the question and I UP/DOWN vote a question.
-UP/DOWN vote count for that question will be updated.
-Given that I'm a user who is signed in and is the NOT owner of the question and after I UP/DOWN vote a question.
-You will stay at the same page. Vote count will update.
-Given that I'm a user who is signed in and is the owner of the question and I try to change the vote.
-If you had up voted a question, you will see down vote and vice versa.
-Once vote is changed
-vote count update accordingly
+1. Given that I'm a user who is not signed in
+* There will be no UP/DOWN vote for questions
+2. Given that I'm a user who is signed in and is NOT the owner of the question.
+* There will be UP/DOWN vote for that question
+3. Given that I'm a user who is signed in and is the owner of the question.
+* There will be no UP/DOWN vote for that question
+4. Given that I'm a user who is signed in and is NOT the owner of the question and I UP/DOWN vote a question.
+* UP/DOWN vote count for that question will be updated.
+5. Given that I'm a user who is signed in and is NOT the owner of the question and after I UP/DOWN vote a question.
+* You will stay at the same page. Vote count will update.
+6. Given that I'm a user who is signed in and IS the owner of the question and I try to change the vote.
+* Nothing happens
+7. Once vote is changed
+> Vote count update accordingly
 
 # Votes answer (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
 
 ## Questions
-How will I be able to downVote and upVote an answer?
-there will be a downVote button and upVote button on question/id >>answer
+* How will I be able to downVote and upVote an answer?
+> There will be a downVote button and upVote button on question/id >>answer
 
-Where will I be redirected after I vote?
-no redirection, user stays on the same page.
+* Where will I be redirected after I vote?
+> No redirection, user stays on the same page.
 
-After I vote does the count changes?
-yes total count of upVote and downVote get adjusted accordingly
+* After I vote does the count changes?
+> yes total count of upVote and downVote get adjusted accordingly
 
-Can I vote on my answer?
-No
+* Can I vote on my answer?
+> No
 
 ## Acceptance Criteria
-Given that I'm a user who is not signed in
-There will be no UP/DOWN vote for answer
-Given that I'm a user who is signed in and is not the owner of the answer.
-There will be UP/DOWN vote for that answer
-Given that I'm a user who is signed in and is the owner of the answer.
-There will be no UP/DOWN vote for that answer
-Given that I'm a user who is signed in and is the NOT owner of the answer and I UP/DOWN vote a answer.
-UP/DOWN vote count for that answer will be updated.
-Given that I'm a user who is signed in and is the NOT owner of the answer and after I UP/DOWN vote a answer.
-You will stay at the same page. Vote count will update.
-Given that I'm a user who is signed in and is the owner of the answer and I try to change the vote.
-If you had up voted an answer, you will see down vote and vice versa.
-Once vote is changed
+1. Given that I'm a user who is not signed in
+* There will be no UP/DOWN vote for answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+* There will be UP/DOWN vote for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+* There will be no UP/DOWN vote for that answer
+4. Given that I'm a user who is signed in and is the NOT owner of the answer and I UP/DOWN vote a answer.
+* UP/DOWN vote count for that answer will be updated.
+5. Given that I'm a user who is signed in and is the NOT owner of the answer and after I UP/DOWN vote a answer.
+* You will stay at the same page. Vote count will update.
+6. Once vote is changed
 vote count update accordingly
 
 # Bonus: Votes comment (UP/DOWN)
 As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
 
-How will I be able to downVote and upVote a comment?
-there will be a downVote button and upVote button on question/id >>comment or question/id>>answer>>comment
+* How will I be able to downVote and upVote a comment?
+> There will be a downVote button and upVote button on question/id >>comment or question/id>>answer>>comment
 
-Where will I be redirected after I vote?
-no redirection, user stays on the same page.
+* Where will I be redirected after I vote?
+> No redirection, user stays on the same page.
 
-After I vote does the count changes?
-yes total count of upVote and downVote get adjusted accordingly
+* After I vote does the count changes?
+> Yes, total count of upVote and downVote get adjusted accordingly
 
-Can I vote on my comment?
-No
+* Can I vote on my comment?
+> No
 
-Will I be able to downvote and upvote my own answer
-No, decide with the group (are we doing this with question?)
+* Will I be able to downvote and upvote my own answer
+> No, decide with the group (are we doing this with question?)
 
 Acceptance Criteria
-TO DO
+TODO............
 
 # Comment
 ## Create Comment
 As an authorized user I want to be able to make a comment under answers so I can communicate my thoughts on the answer.
 
 ## Questions
-How will I be able to make a comment?
-There will be a button on each answer to make a comment
+* How will I be able to make a comment?
+> There will be a button on each answer to make a comment
 
-What will happen when I press a button?
-A form will appear under the answer
+* What will happen when I press a comment button?
+> A form will appear under the answer
 
-What kind of form will it be?
-It will be a text area form at first.
+* What kind of form will it be?
+> It will be a text area form.
 
 ## Acceptance Criteria
-Given a logged in user
-There will be a create comment button
-Given a unauthorized user
-There will not be a create comment button
+1. Given a logged in user
+* There will be a create comment button
+2. Given a unauthorized user
+* There will not be a create comment button
 # Edit Comment
 As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
 
 ## Questions
-How will I be able to edit a comment?
-There will be a button next to each of your comments
+* How will I be able to edit a comment?
+> There will be a button next to each of your comments
 
-What will happen when I press the button?
-A form will populate where your comment is currently.
+* What will happen when I press the button?
+> A form will populate where your comment is currently.
 
-What kind of input will the form have?
-The form will have a text area input for content.
+* What kind of input will the form have?
+> The form will have a text area input for content.
 
 ## Acceptance Criteria
-Given a logged in user who "owns" the comment
-There will be a edit button
-Given a unauthorized user
-There will not be a edit button
-Given a user who does not "own" the comment
-There will not be a edit button
+1. Given a logged in user who "owns" the comment
+* There will be a edit button
+2. Given a unauthorized user
+* There will not be a edit button
+3. Given a user who does not "own" the comment
+* There will not be a edit button
 
 # Delete Comments
 As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
 
 ## Questions
-How will I delete a comment?
-You'll be able to click a button next to your comment.
+* How will I delete a comment?
+> You'll be able to click a edit button next to your comment.
 
-What will happen when I click the button?
-The comment will be deleted and the page will reload.
+* What will happen when I click the button?
+> The comment will be deleted and the page will reload.
 
-If I am not logged in when trying to create a comment where will I be redirected?
-To the /log-in route
+* If I am not logged in when trying to create a comment where will I be redirected?
+> To the /log-in route
 
 ## Acceptance Criteria
-Given a logged in user
-There will be a delete button
-Given a unauthorized user
-There will not be a delete button
-Given a user who does not "own" the comment
-There will not be a delete button
+1. Given a logged in user
+* There will be a delete button
+2. Given a unauthorized user
+* There will not be a delete button
+3. Given a user who does not "own" the comment
+* There will not be a delete button
 
 # Read Comments
 As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
 
 ## Questions
-Will non-logged in users be able to see comments?
-Yes
+* Will non-logged in users be able to see comments?
+> Yes
 
-Where will the comments be seen?
-They will be seen below it's given answer.
+* Where will the comments be seen?
+> They will be seen below it's given answer.
 
 ## Acceptance Criteria
 All users will be able to read comments at /questions/:id
